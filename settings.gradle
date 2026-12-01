@@ -1,0 +1,10 @@
+rootProject.name = "IVPN_Connector"
+
+include(':QiguaiLogger')
+include(':SimpleYaml')
+include(':QiguaiBase')
+
+// Set a custom path for a project
+project(':QiguaiLogger').projectDir = new File(settingsDir, '../QiguaiLogger')
+project(':SimpleYaml').projectDir = new File(settingsDir,'../SimpleYaml')
+project(':QiguaiBase').projectDir = new File(settingsDir, '../QiguaiBase')
